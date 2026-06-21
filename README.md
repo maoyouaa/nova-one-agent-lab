@@ -24,7 +24,7 @@ NOVA One 提供月光银、雾蓝和石墨黑三种配色。Starter 页面初次
 4. 授权最小修改；
 5. 核对测试、浏览器行为和完整 diff。
 
-从 [workshop/00-START-HERE.md](workshop/00-START-HERE.md) 开始，任务契约见 [DEMO_TASK.md](DEMO_TASK.md)。
+从 [workshop/00-START-HERE.md](workshop/00-START-HERE.md) 开始，任务契约见 [DEMO_TASK.md](DEMO_TASK.md)。需要完成 GitHub 协作闭环时，继续阅读 [workshop/01-GITHUB-PR-FLOW.md](workshop/01-GITHUB-PR-FLOW.md)。
 
 ## 验证命令
 
@@ -43,7 +43,12 @@ Starter 基线应当恰好有一项失败测试；它是本练习的一部分。
 - Chrome、Edge、Firefox 或 Safari 的当前版本；
 - 不依赖网络，不运行 npm install。
 
+## GitHub 练习方式
+
+公开仓库作为 Template Repository 使用。每组通过 Use this template 创建独立仓库，再让 Agent 创建修复分支、提交、推送并创建目标为 main 的 PR。不要让所有组把同一个修复合并进讲师模板仓库。
+
+PR 会自动运行零依赖测试；Starter 的测试故意失败，正确修复后检查才会变绿。
+
 ## 练习终点
 
-完成修改、自动测试、浏览器验收和 diff 审查后停止。不要提交、推送或创建 PR。
-
+完成修改、自动测试、浏览器验收和 diff 审查后，由人确认提交范围。随后提交并推送独立分支、创建 PR；等待同伴审查和检查通过后再合并。

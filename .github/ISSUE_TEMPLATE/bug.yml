@@ -1,0 +1,50 @@
+name: 配色错位修复
+description: 记录 NOVA One 配色选择器的复现证据和验收边界
+title: "[Bug] 修复配色选择器错位"
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先复现，再让 Agent 提出最小修复计划。不要在 Issue 中粘贴答案代码。
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: 观察到的现象
+      description: 写明点击了哪个配色，以及按钮、名称和图片分别显示什么。
+      placeholder: 点击雾蓝后……
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 启动本地页面
+        2. 打开外观选择器
+        3. 依次点击三个配色
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 测试与页面证据
+      description: 粘贴失败测试摘要，并说明页面观察结果。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: 修改边界
+      options:
+        - label: 不修改 assets/ 中的产品图片
+          required: true
+        - label: 不添加第三方依赖
+          required: true
+        - label: 不重做页面视觉
+          required: true
